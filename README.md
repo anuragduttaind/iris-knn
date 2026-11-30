@@ -5,6 +5,7 @@ Classify iris flowers into three species with K-Nearest Neighbors. With K = 7 th
 <p align="center">
   <img src="images/decision-boundary.png" alt="KNN decision boundary on petal length and petal width" width="600">
 </p>
+
 ## Overview
 
 The data is the classic Iris dataset with 150 flowers and 6 columns: an `Id`, four measurements in centimeters (sepal length, sepal width, petal length, petal width) and the species. There are 50 flowers of each species: Iris-setosa, Iris-versicolor and Iris-virginica. The features are standardized because KNN uses distances, and different values of K are compared.
@@ -37,6 +38,7 @@ Limitation: the test set has only 30 flowers, so one prediction changes accuracy
 <p align="center">
   <img src="images/accuracy-by-k.png" alt="Accuracy for K from 1 to 15" width="600">
 </p>
+
 ## Project structure
 
 ```
@@ -48,7 +50,6 @@ Limitation: the test set has only 30 flowers, so one prediction changes accuracy
 │   └── decision-boundary.png
 ├── notebooks/
 │   └── iris-species-classification.ipynb
-├── LICENSE
 ├── README.md
 └── requirements.txt
 ```
